@@ -1,0 +1,10 @@
+objectid,title,description,creator,subject,display_template,filename,object_location,image_small,image_thumb
+ill-adv-001,Adventure CSV Journal,,,,image,adventure-csv.png,/objects/adventure-csv.png,/objects/small/adventure-csv_sm.jpg,/objects/thumbs/adventure-csv_th.jpg
+ill-adv-002,Adventure journal choices,,,,image,adventure-journal.png,/objects/adventure-journal.png,/objects/small/adventure-journal_sm.jpg,/objects/thumbs/adventure-journal_th.jpg
+ill-adv-003,Endless corridor,,,,image,corridor.png,/objects/corridor.png,/objects/small/corridor_sm.jpg,/objects/thumbs/corridor_th.jpg
+ill-adv-004,Fading into the deep forest,,,,image,deep-forest.png,/objects/deep-forest.png,/objects/small/deep-forest_sm.jpg,/objects/thumbs/deep-forest_th.jpg
+ill-adv-005,Fading into the fields,,,,image,fields.png,/objects/fields.png,/objects/small/fields_sm.jpg,/objects/thumbs/fields_th.jpg
+ill-adv-006,First choices,,,,image,first-choices.png,/objects/first-choices.png,/objects/small/first-choices_sm.jpg,/objects/thumbs/first-choices_th.jpg
+ill-adv-007,Forest Feast,,,,image,forest-feast.png,/objects/forest-feast.png,/objects/small/forest-feast_sm.jpg,/objects/thumbs/forest-feast_th.jpg
+ill-adv-008,Ready for fresh adventure,,,,image,fresh-adventure.png,/objects/fresh-adventure.png,/objects/small/fresh-adventure_sm.jpg,/objects/thumbs/fresh-adventure_th.jpg
+ill-adv-009,Leaving on adventure,,,,image,leaving-burning-wreckage.png,/objects/leaving-burning-wreckage.png,/objects/small/leaving-burning-wreckage_sm.jpg,/objects/thumbs/leaving-burning-wreckage_th.jpg
